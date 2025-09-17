@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shree Shyam Clothing</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #111;
+      color: #fff;
+    }
+    header {
+      background: #000;
+      padding: 15px;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+      color: #f33;
+      letter-spacing: 2px;
+    }
+    nav {
+      text-align: center;
+      margin: 10px 0;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-size: 18px;
+    }
+    nav a:hover {
+      color: #f33;
+    }
+    .hero {
+      background: url("https://images.unsplash.com/photo-1521336575822-6da63fb45455") center/cover no-repeat;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .hero h1 {
+      background: rgba(0,0,0,0.6);
+      padding: 20px;
+      border-radius: 10px;
+      font-size: 36px;
+    }
+    .products {
+      padding: 40px 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #222;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    .card img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+    }
+    .card-content {
+      padding: 15px;
+      text-align: center;
+    }
+    .card-content h3 {
+      margin: 10px 0;
+      font-size: 20px;
+      color: #f33;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 15px;
+      background: #f33;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+    .btn:hover {
+      background: #c00;
+    }
+    footer {
+      text-align: center;
+      background: #000;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>Shree Shyam Clothing</header>
+  <nav>
+    <a href="#products">Products</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h1>Streetwear for the Next Generation</h1>
+  </section>
+
+  <section id="products" class="products">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1542060748-10c28b62716b" alt="Oversized T-Shirt">
+      <div class="card-content">
+        <h3>Oversized T-Shirt</h3>
+        <p>₹499</p>
+        <a class="btn" href="https://wa.me/918100536691" target="_blank">Order on WhatsApp</a>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1617137968427-85924cdbd723" alt="Crop Top">
+      <div class="card-content">
+        <h3>Crop Top</h3>
+        <p>₹399</p>
+        <a class="btn" href="https://wa.me/918100536691" target="_blank">Order on WhatsApp</a>
+      </div>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1581655353564-df123a1eb820" alt="Street Hoodie">
+      <div class="card-content">
+        <h3>Street Hoodie</h3>
+        <p>₹799</p>
+        <a class="btn" href="https://wa.me/918100536691" target="_blank">Order on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" style="padding:40px; text-align:center;">
+    <h2>About Us</h2>
+    <p>We are Shree Shyam Clothing – creating stylish oversized & streetwear for today’s youth. 
+    Quality fabrics, trending designs, and affordable prices.</p>
+  </section>
+
+  <section id="contact" style="padding:40px; text-align:center;">
+    <h2>Contact</h2>
+    <p>WhatsApp: <a href="https://wa.me/918100536691" target="_blank">+91 8100536691</a></p>
+    <p>Email: shreeshyamclothing@gmail.com</p>
+    <p>Instagram: <a href="https://instagram.com/shreeshyamclothing" target="_blank">@shreeshyamclothing</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Shree Shyam Clothing. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
